@@ -1,0 +1,12 @@
+chat_shortcuts_description_add	33a0cfd9	指定したプレイヤーをフレンドに追加します（/add player_name）
+chat_shortcuts_description_all	2aa4ea44	現在のゲームの全プレイヤーにチャットを送ります（/all message）
+chat_shortcuts_description_block	4e290558	指定したプレイヤーのチャットと音声を、解除するまで永続的にブロックします（/block player_name）
+chat_shortcuts_description_help	7377e752	現在のゲーム領域で使えるチャットのコマンドをすべて表示します（/help）
+chat_shortcuts_description_invite	25d099ec	指定したプレイヤーを現在のゲームに招待します（/invite player_name）
+chat_shortcuts_description_mute	fe723f01	指定したプレイヤーのチャットと音声を、現在のセッションの間ミュートします（/mute player_name）
+chat_shortcuts_description_pm	129d3a32	指定したプレイヤーに個人メッセージを送ります（/pm player_name message）
+chat_shortcuts_description_profile	aa49e5da	指定したプレイヤーのプロフィールを表示します（/profile player_name）
+chat_shortcuts_description_r	c21d3f79	最後にあなたへささやいた相手に返信します（/r message）
+chat_shortcuts_description_team	ce3e93b7	現在のチームのプレイヤーにチャットを送ります（/team message）
+chat_shortcuts_description_unblock	c332c85e	指定したプレイヤーのチャットと音声のブロックを解除します（/unblock player_name）
+chat_shortcuts_description_unmute	e2c61124	指定したプレイヤーのチャットと音声のミュートを、現在のセッションの間解除します（/unmute player_name）

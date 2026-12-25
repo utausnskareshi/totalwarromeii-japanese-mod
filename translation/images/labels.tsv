@@ -1,0 +1,18 @@
+# 歴史的会戦の導入地図に重ねて表示される地名ラベル(文字だけの画像)を、日本語で描き直すための指定。
+# tools/draw_labels.py がこの表を読み、同梱の BIZ UDP 明朝で translation/images/pack/ の下に PNG を描く。
+# 原作の画像は使わない。ここにあるのは、画像の大きさと、文字・目印を置く位置(原作の画面と同じ場所に出すための寸法)だけ。
+#
+# 列: pack 内パス / 幅 / 高さ / 文字 / 文字の枠(左,上,右,下) / 目印の輪の中心(x,y。無ければ -) / 傾き(反時計回りの度数) / 描き方
+#   描き方 label … こげ茶の文字に明るい光彩(地図の上の地名札)
+#          map   … 地図に直接書いたような、薄めの茶色の大きな文字(傾きは枠の中心を軸に回す)
+ui/skins/default/hb_alesia_text.png	230	106	アレシア	27,14,195,53	109,79	0	label
+ui/skins/default/hb_alesia_gaul_text.png	974	772	ガリア	250,232,698,378	-	39	map
+ui/skins/default/hb_alexandria.png	352	121	アレクサンドリア	14,9,335,55	172,97	0	label
+ui/skins/default/hb_cannae.png	290	136	カンナエ	9,61,271,116	144,26	0	label
+ui/skins/default/hb_pydna_cynoscephalae_label.png	221	36	キュノスケファライ	2,5,215,29	-	0	label
+ui/skins/default/hb_pydna_label.png	194	67	ピュドナ	12,9,182,53	-	0	label
+ui/skins/default/hb_pydna_pella_label.png	116	51	ペラ	13,8,103,38	-	0	label
+ui/skins/default/hb_pydna_rome_label.png	148	57	ローマ	18,7,131,42	-	0	label
+ui/skins/default/hb_pydna_rome_marker.png	148	93	ローマ	18,7,131,42	74,66	0	label
+ui/skins/default/hb_raphia.png	257	136	ラフィア	11,20,248,74	123,109	0	label
+ui/skins/default/hb_zama.png	230	136	ザマ	26,19,202,74	114,109	0	label

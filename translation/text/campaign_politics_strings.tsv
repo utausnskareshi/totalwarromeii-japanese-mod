@@ -1,0 +1,201 @@
+campaign_politics_strings_string_action_authority_requirement	b2fdcfc2	[[col:yellow]]権威 %n が必要です。[[/col]]
+campaign_politics_strings_string_action_available_only_for_faction_leader	7939be08	[[col:yellow]]この行動は一族の長だけが行えます。[[/col]]
+campaign_politics_strings_string_action_cunning_requirement	d207e28b	[[col:yellow]]狡知 %n が必要です。[[/col]]
+campaign_politics_strings_string_action_desc_target_party_loses_x_senators	6b4d1735	対象党派は元老院議員を %d 人失う
+campaign_politics_strings_string_action_desc_up_to_x_power_for_target_party	09dca45a	対象党派の影響力 最大 %d%
+campaign_politics_strings_string_action_desc_x_loyalty_other_parties_for_x_turns	7c7c25d4	他の全党派の忠誠 %+d（%dターン）
+campaign_politics_strings_string_action_desc_x_loyalty_penalty_other_parties_for_x_turns	7c7c25d4	他の全党派の忠誠 %+d（%dターン）
+campaign_politics_strings_string_action_desc_x_loyalty_penalty_target_party_for_x_turns	0396210a	対象党派の忠誠 %+d（%dターン）
+campaign_politics_strings_string_action_desc_x_loyalty_target_party_for_x_turns	0396210a	対象党派の忠誠 %+d（%dターン）
+campaign_politics_strings_string_action_disabled_reason_high_family_leader_gravitas	cb64de02	[[col:red]]一族の長の威厳が高すぎます。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_high_gravitas	3af3c495	[[col:red]]この人物の威厳が高すぎます。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_in_transit	accd2ac3	[[col:red]]この人物は今は動けません。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_low_initiator_authority	53449230	[[col:red]]使用不可：権威が不足しています。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_low_initiator_cunning	8dde6d65	[[col:red]]使用不可：狡知が不足しています。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_low_initiator_zeal	09a789a1	[[col:red]]使用不可：熱意が不足しています。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_low_zeal_and_authority	2739a38d	[[col:red]]使用不可：熱意と権威が不足しています。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_non_ruling_party_member	a0f9306b	[[col:red]]この人物は与党の一員ではありません。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_not_a_politician	82a867a2	[[col:red]]使用不可：この人物は現在、軍を指揮しています。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_not_from_family_tree_bloodline	c7bf6de9	[[col:red]]この人物はこの一族の血筋ではありません。[[/col]]
+campaign_politics_strings_string_action_disabled_reason_not_party_leader	ee207df3	[[col:red]]この人物は党派の長ではありません。[[/col]]
+campaign_politics_strings_string_action_divorce_spouse_max_gravitas_requirement	c4558b85	[[col:yellow]]配偶者の威厳が %n 以下である必要があります。[[/col]]
+campaign_politics_strings_string_action_divorce_spouse_max_party_loyalty_requirement	0f380ee5	[[col:yellow]]配偶者の党派の忠誠が %n 未満である必要があります。[[/col]]
+campaign_politics_strings_string_action_divorce_spouse_spouse_gravitas_mod	7dc89bdd	配偶者の威厳 %+n
+campaign_politics_strings_string_action_effect_all_children_gravitas_mod	46312948	他の資格ある後継者全員の威厳 %+n
+campaign_politics_strings_string_action_effect_bundle_duration_info_plural	8b7e2a51	（%nターン間）
+campaign_politics_strings_string_action_effect_bundle_duration_info_single	b0ec2196	（%nターン間）
+campaign_politics_strings_string_action_effect_current_heir_gravitas_mod	67aa06af	現在の後継者の威厳 %+n
+campaign_politics_strings_string_action_effect_other_family_members_gravitas_mod	93af123e	一族の他の全員の威厳 %+n
+campaign_politics_strings_string_action_effect_other_parties_influence_mod_perc	279bc7af	他の全党派の影響力 %+n%%
+campaign_politics_strings_string_action_effect_target_authority_mod	5c5b98f3	対象の権威 %+n
+campaign_politics_strings_string_action_effect_target_cunning_mod	304c86b5	対象の狡知 %+n
+campaign_politics_strings_string_action_effect_target_gravitas_mod	ca7181ed	対象の威厳 %+n
+campaign_politics_strings_string_action_effect_target_party_other_members_gravitas_mod	85c9831a	党派の全員の威厳 %+n
+campaign_politics_strings_string_action_effect_target_party_other_members_if_from_ownn_party_gravitas_mod	ea189f65	対象が自党派の場合、党派の全員の威厳 %+n
+campaign_politics_strings_string_action_effect_target_zeal_mod	aabcc1d5	対象の熱意 %+n
+campaign_politics_strings_string_action_family_leader_authority	1630b76c	一族の長の権威
+campaign_politics_strings_string_action_if_used_on_member_of_another_party	c6dee5df	他党派の一員に使った場合：
+campaign_politics_strings_string_action_initiator_authority_family_leader_authority_delta_requirement	bc38e813	[[col:yellow]]一族の長の権威が対象より %n 低い必要があります。[[/col]]
+campaign_politics_strings_string_action_initiator_authority_target_zeal_delta_requirement	6c585954	[[col:yellow]]対象の熱意より権威が %n 高い必要があります。[[/col]]
+campaign_politics_strings_string_action_initiator_convalescing	adcad0d1	[[col:red]]現在は実行できません。[[/col]]
+campaign_politics_strings_string_action_initiator_cunning_target_authority_delta_requirement	031b3b20	[[col:yellow]]対象の権威より狡知が %n 高い必要があります。[[/col]]
+campaign_politics_strings_string_action_initiator_cunning_target_zeal_delta_requirement	dc51dcca	[[col:yellow]]対象の熱意より狡知が %n 高い必要があります。[[/col]]
+campaign_politics_strings_string_action_initiator_effects	80d78df0	実行者：
+campaign_politics_strings_string_action_initiator_gravitas_mod	f4fed9e0	実行者の威厳 %+n
+campaign_politics_strings_string_action_initiator_spouse_effects	84e7664e	配偶者：
+campaign_politics_strings_string_action_initiator_target_authority_delta_requirement	28bfe64a	[[col:yellow]]対象より権威が %n 高い必要があります。[[/col]]
+campaign_politics_strings_string_action_initiator_target_cunning_delta_requirement	923727cf	[[col:yellow]]対象より狡知が %n 高い必要があります。[[/col]]
+campaign_politics_strings_string_action_initiator_target_spouse_effects	fa44ec22	対象の配偶者：
+campaign_politics_strings_string_action_initiator_target_zeal_delta_requirement	38f956c4	[[col:yellow]]対象より熱意が %n 高い必要があります。[[/col]]
+campaign_politics_strings_string_action_initiator_target_zeal_max_delta_requirement	26ac4cb6	[[col:yellow]]対象の熱意が実行者より %n ポイントを超えて低くてはいけません。[[/col]]
+campaign_politics_strings_string_action_initiator_zeal_target_cunning_delta_requirement	ad007de7	[[col:yellow]]対象の狡知より熱意が %n 高い必要があります。[[/col]]
+campaign_politics_strings_string_action_loyalty_change_other_parties_noturns	5fc33f82	忠誠 %+n（他党派）
+campaign_politics_strings_string_action_loyalty_change_other_parties_turn	3845e8d4	忠誠 %+n（%nターン、他党派）
+campaign_politics_strings_string_action_loyalty_change_other_parties_turns	de32febc	忠誠 %+n（%nターン、他党派）
+campaign_politics_strings_string_action_loyalty_change_own_party_noturns	dde693bb	忠誠 %+n
+campaign_politics_strings_string_action_loyalty_change_own_party_turn	38a27e62	忠誠 %+n（%nターン）
+campaign_politics_strings_string_action_loyalty_change_own_party_turns	ff4fdccd	忠誠 %+n（%nターン）
+campaign_politics_strings_string_action_max_gravitas_requirement	3902bbd2	[[col:yellow]]威厳が %n 以下である必要があります。[[/col]]
+campaign_politics_strings_string_action_max_leader_gravitas_requirement	b51a52d6	[[col:yellow]]一族の長の威厳が %n 未満である必要があります。[[/col]]
+campaign_politics_strings_string_action_not_available_for_faction_leader	89321043	[[col:red]]勢力指導者には使えません。[[/col]]
+campaign_politics_strings_string_action_not_available_for_non_ruling_party_leader	5cd09b6e	[[col:red]]与党ではない党派の長には使えません。[[/col]]
+campaign_politics_strings_string_action_not_available_for_non_ruling_party_members	95753f58	[[col:red]]与党ではない党派の一員には使えません。[[/col]]
+campaign_politics_strings_string_action_not_available_for_ruling_party_members	4f8a1ea9	[[col:red]]自党派の一員には使えません。[[/col]]
+campaign_politics_strings_string_action_target_authority	18f04e59	対象の権威 %n
+campaign_politics_strings_string_action_target_authority_mod	5c5b98f3	対象の権威 %+n
+campaign_politics_strings_string_action_target_convalescing	97069046	対象は不在です。
+campaign_politics_strings_string_action_target_cunning	6898a7ad	対象の狡知 %n
+campaign_politics_strings_string_action_target_disabled_reason_dead	1079261d	[[col:red]]死亡した人物には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_from_family_tree	aca3c27c	[[col:red]]一族の者には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_from_other_faction	201915fc	[[col:red]]この人物は別の勢力に属しています。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_from_primary_party	ef6b214d	[[col:red]]自党派の一員には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_has_not_right_to_be_heir	90e5a265	[[col:red]]この人物には後継者となる資格がありません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_heir	0ed09f68	[[col:red]]後継者には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_immortal	b1681dfa	[[col:red]]この人物は暗殺できません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_low_initiator_authority	071bce16	[[col:red]]権威が不足しています。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_low_initiator_cunning	ee795bf6	[[col:red]]狡知が不足しています。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_low_initiator_gravitas	8183a017	[[col:red]]実行者の威厳が低すぎます。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_low_initiator_zeal	c3981d29	[[col:red]]熱意が不足しています。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_low_target_party_loyalty	f9a98eaf	[[col:red]]この人物の党派の忠誠が低すぎます。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_low_target_zeal	4c778159	[[col:red]]この人物の熱意が低すぎます。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_married	d65f745d	[[col:red]]既婚の人物には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_not_a_party_leader	e359c737	[[col:red]]党派の長にのみ使えます。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_not_come_of_age	22d04071	[[col:red]]この人物はまだ成人していません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_not_from_family_tree	6a60745b	[[col:red]]対象の人物は与党の一員であり、かつ一族の血筋である必要があります。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_not_married	7207f157	[[col:red]]この人物は未婚です。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_not_same_party	0fa5bcdd	[[col:red]]この人物は別の党派に属しています。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_not_suitable_for_heir	24b1224f	[[col:red]]この人物には後継者となる継承権がありません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_party_leader	c45fb48f	[[col:red]]党派の長には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_same_party	8e775c5e	[[col:red]]同じ党派の一員には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_same_sex	aa1ef0f9	[[col:red]]同性の人物には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_self	ec7121a5	[[col:red]]自分自身には使えません。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_sent_off_for_tutoring	79cf939b	[[col:red]]対象の人物は現在不在です。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_too_old	6ce287ee	[[col:red]]この人物は高齢すぎます。[[/col]]
+campaign_politics_strings_string_action_target_disabled_reason_too_young	02fadb3d	[[col:red]]この人物は若すぎます。[[/col]]
+campaign_politics_strings_string_action_target_effects	254d7515	対象：
+campaign_politics_strings_string_action_target_gravitas	9d678c34	対象の威厳 %n
+campaign_politics_strings_string_action_target_gravitas_mod	ca7181ed	対象の威厳 %+n
+campaign_politics_strings_string_action_target_non_negative_party_loyalty_requirement	89add1cc	[[col:yellow]]党派の忠誠が正の値である必要があります。[[/col]]
+campaign_politics_strings_string_action_target_party_loyalty	fbf889ca	対象の党派の忠誠 %n
+campaign_politics_strings_string_action_target_party_min_loyalty_requirement	a9df0345	[[col:yellow]]党派の忠誠が %n 以上である必要があります。[[/col]]
+campaign_politics_strings_string_action_target_zeal	430583d1	対象の熱意 %n
+campaign_politics_strings_string_action_zeal_or_authority_requirement	928959c4	[[col:yellow]]熱意 %n または権威 %n が必要です。[[/col]]
+campaign_politics_strings_string_action_zeal_requirement	c413bf0f	[[col:yellow]]熱意 %n が必要です。[[/col]]
+campaign_politics_strings_string_adopt_desc	caff7107	党派の一員を自分の一族に養子として迎えます。
+campaign_politics_strings_string_adopt_fail_party_leader	040c8c88	党派の長は養子にできません。
+campaign_politics_strings_string_adopt_target_desc	667c7b16	この人物を自分の一族に養子として迎えます。
+campaign_politics_strings_string_adoption_accepted_desc	112dedf5	人物を養子にしました。
+campaign_politics_strings_string_assassinate_desc	42264692	人物を暗殺させます。
+campaign_politics_strings_string_assassinate_fail_faction_leader	ecc397a4	自分の勢力指導者は暗殺できません。
+campaign_politics_strings_string_assassinate_husband_desc	7147fccb	この人物の夫の暗殺を試みます。
+campaign_politics_strings_string_assassinate_result_target_killed	aff393f2	対象の人物は殺害されました。
+campaign_politics_strings_string_assassinate_result_target_wounded	b811e2fd	対象の人物は負傷しました。
+campaign_politics_strings_string_assassinate_target_desc	0db63094	この人物を暗殺します。
+campaign_politics_strings_string_assassinate_wife_desc	f752027f	この人物の妻の暗殺を試みます。
+campaign_politics_strings_string_blackmail_gravitas_loss	2189728a	威厳 %n
+campaign_politics_strings_string_bribe_desc	5dc9dea5	この人物を買収し、自分の党派に引き入れます。
+campaign_politics_strings_string_bribe_fail_party_leader	0d09210d	党派の長は買収できません。
+campaign_politics_strings_string_divorce_desc	dbe5bbcd	この人物に離婚を強要します。
+campaign_politics_strings_string_divorce_disabled_reason_high_spouse_gravitas	ba06c0da	[[col:red]]配偶者の威厳が高すぎます。[[/col]]
+campaign_politics_strings_string_divorce_disabled_reason_high_spouse_party_loyalty	1530cabc	[[col:red]]配偶者の党派の忠誠が高すぎます。[[/col]]
+campaign_politics_strings_string_divorce_disabled_reason_spouse_dont_has_negative_trait	261336a7	[[col:red]]離婚の理由がありません。[[/col]]
+campaign_politics_strings_string_do_a_favour_desc	2ce5df02	他党派の一員に個人的な便宜を図ります。
+campaign_politics_strings_string_do_a_favour_effect_desc	d3c28630	対象の自党派の一員の権威 %+n\n他党派の一員の威厳 %+n
+campaign_politics_strings_string_do_a_favour_target_desc	1ca06b60	この人物に便宜を図ります。
+campaign_politics_strings_string_embezzle_funds_desc	b2a5fc21	不正と巧みな帳簿操作で国庫を損なわせます。
+campaign_politics_strings_string_embezzle_funds_effect	c7c7b245	硬貨の獲得 %+n
+campaign_politics_strings_string_entice_desc	9f2e737e	他党派の一員を説得し、自分の陣営に加わらせます。
+campaign_politics_strings_string_entice_effect	7e0dc76c	対象の威厳が半減
+campaign_politics_strings_string_entice_target_desc	b2f74976	この人物を誘惑します。
+campaign_politics_strings_string_fail_gravitas	6271f176	この人物は威厳が低く、この行動を考えることもできません。
+campaign_politics_strings_string_fail_money	62d25440	この行動を行う資金が足りません。
+campaign_politics_strings_string_fail_power	fc97b83e	影響力が不足しています。
+campaign_politics_strings_string_fail_target	63004938	[[col:green]]この行動に有効な対象がいません。[[/col]]
+campaign_politics_strings_string_flirt_desc	678f8866	魅力と才覚で他の人物に好印象を与えます。
+campaign_politics_strings_string_flirt_target_desc	244d21a5	この人物に言い寄ります。
+campaign_politics_strings_string_gather_support_desc	5458fa49	迷っている者たちの支持を求め、政治的立場を固めます。
+campaign_politics_strings_string_gather_support_own_party_power_modify_desc	43f3eff8	自党派の影響力 %+n%%
+campaign_politics_strings_string_get_into_position_age_and_rank_requirement	c8a8aa53	[[col:yellow]]この人物は %n 歳以上で、序列 %n 以上である必要があります。[[/col]]
+campaign_politics_strings_string_get_into_position_age_requirement	aafe5a96	[[col:yellow]]この人物は %n 歳以上である必要があります。[[/col]]
+campaign_politics_strings_string_get_into_position_desc	5f1a6a6b	影響力を使い、この人物をより高い官職に就けます。
+campaign_politics_strings_string_get_into_position_rank_requirement	b1abe1ed	[[col:yellow]]この人物は序列 %n 以上である必要があります。[[/col]]
+campaign_politics_strings_string_get_into_position_tech_requirement	ba92125f	[[col:yellow]]使用不可：技術（%S）が必要です。[[/col]]
+campaign_politics_strings_string_government_reform_transition_cost	98f91150	勢力全体の治安 %n（1ターンごとに %n ずつ減衰）
+campaign_politics_strings_string_government_reform_transition_cost_loyalty	6c1e9b7d	全党派の忠誠 %n（1ターンごとに %n ずつ減衰）
+campaign_politics_strings_string_gravitas_cost	56366843	威厳コスト：%n
+campaign_politics_strings_string_gravitas_effect	18c309f1	この人物の威厳 %d～%d
+campaign_politics_strings_string_insult_desc	c6d1191e	他の人物を公然と辱めます。
+campaign_politics_strings_string_insult_target_desc	219fac57	この人物を侮辱します。
+campaign_politics_strings_string_invalid_target	b6c86d76	無効な対象です。
+campaign_politics_strings_string_leisure_time_desc	d0da6afb	当然の休暇を取り、政治から離れて一息つきます。
+campaign_politics_strings_string_loyalty_effect	655940f6	その党派の忠誠 %d（%dターン）
+campaign_politics_strings_string_make_heir_desc	147bccfd	王朝を誰が継ぐかを宣言します。
+campaign_politics_strings_string_make_heir_target_desc	9b2b4818	この人物を後継者にします。
+campaign_politics_strings_string_marry_desc	e8b1a2e5	与党と対立する党派の一員との結婚を取り決めます。
+campaign_politics_strings_string_marry_effect	d0bc2456	配偶者の党派の忠誠 %+n（%nターン）
+campaign_politics_strings_string_marry_target_desc	73f37314	この人物と結婚します。
+campaign_politics_strings_string_marry_target_gravitas_requirement	c8eaf1f4	[[col:yellow]]対象は実行者より威厳が低い必要があります。[[/col]]
+campaign_politics_strings_string_missions_disabled_imprisoned	d0989701	[[col:red]]使用不可：この人物は投獄中のため、内政任務に送れません。[[/col]]
+campaign_politics_strings_string_missions_disabled_married	c05a35f8	[[col:red]]使用不可：この人物はすでに結婚しています。[[/col]]
+campaign_politics_strings_string_missions_disabled_not_politician	0e76136d	[[col:red]]使用不可：この人物は軍を率いているため、内政任務に送れません。[[/col]]
+campaign_politics_strings_string_missions_disabled_on_mission	01e70b7b	[[col:red]]使用不可：この人物はすでに任務中です。[[/col]]
+campaign_politics_strings_string_missions_disabled_wounded	7bb2a6e2	[[col:red]]使用不可：この人物は負傷しているため、内政任務に送れません。[[/col]]
+campaign_politics_strings_string_money_cost	0a930afb	費用（硬貨）：%d
+campaign_politics_strings_string_organize_games_desc	7c37763b	政治家を問題の多い属州に送り、統治を手伝わせます。うまくいけば秩序が戻るでしょう。\n\nこの人物の威厳 +%n
+campaign_politics_strings_string_organize_games_no_province	acc9016a	[[col:red]]この政治家を送れる属州がありません。[[/col]]
+campaign_politics_strings_string_party_provoke_desc	ae86c394	対象の党派を挑発し、分離独立を起こさせます。
+campaign_politics_strings_string_party_provoke_desc_low_loyalty	07518489	党派の忠誠が負の値である必要があります。
+campaign_politics_strings_string_party_provoke_desc_protected	b69ae823	現在、分離独立・内戦から保護されています。
+campaign_politics_strings_string_party_provoke_disabled	093ee449	挑発できません：
+campaign_politics_strings_string_party_purge_desc	9d31b4a7	この党派を支持する者全員を組織的に虐殺します。
+campaign_politics_strings_string_party_recently_purged	58f99ded	この党派は最近粛清されました。
+campaign_politics_strings_string_party_secure_loyalty_desc	c2e380ce	党派の指導者たちと交渉し、体制への忠誠を引き続き確保します。
+campaign_politics_strings_string_party_secure_loyalty_disabled_still_running	d2c3b986	[[col:red]]この党派の忠誠はすでに確保されています。[[/col]]
+campaign_politics_strings_string_power_cost	80f492f8	影響力：%d
+campaign_politics_strings_string_praise_desc	549e88c2	友人または敵対者について称賛の言葉を広めます。
+campaign_politics_strings_string_praise_effect_authority_chance	c7968e10	%n%% の確率で対象の権威 %+n
+campaign_politics_strings_string_praise_target_desc	b91f3f3f	この人物を称賛します。
+campaign_politics_strings_string_provoke_desc	f7f37831	狡知と悪巧みで敵対者を激怒させます。
+campaign_politics_strings_string_provoke_effect_desc	658ce428	他党派の一員の狡知 %+n
+campaign_politics_strings_string_provoke_incident_effect	19715504	今後 %nターン、政治的事件が起こりやすくなる
+campaign_politics_strings_string_provoke_target_desc	e5674284	この人物を挑発します。
+campaign_politics_strings_string_secure_loyalty_desc	de269f43	他党派の一員との関係を深め、その党派の忠誠を高めます。
+campaign_politics_strings_string_secure_loyalty_target_desc	ef712c6a	この人物との関係を深めます。
+campaign_politics_strings_string_seek_spouse_desc	f1845019	この人物にふさわしい配偶者を探します。
+campaign_politics_strings_string_seek_spouse_disabled_reason_has_spouse	d65f745d	[[col:red]]既婚の人物には使えません。[[/col]]
+campaign_politics_strings_string_seek_spouse_spouse_gravitas_gain	7dc89bdd	配偶者の威厳 %+n
+campaign_politics_strings_string_send_diplomat_desc	f498fcb6	政治家を対象の勢力への外交任務に送り、関係の改善を図ります。
+campaign_politics_strings_string_send_diplomat_no_faction	c10e31b0	[[col:red]]この政治家を送れる勢力がありません。[[/col]]
+campaign_politics_strings_string_send_emissary_desc	fb64b9a0	政治家を属州に送り、民の最低限の生活を支えさせます。せめて食料だけでも。\n\nこの人物の威厳 +%n
+campaign_politics_strings_string_send_emissary_no_province	acc9016a	[[col:red]]この政治家を送れる属州がありません。[[/col]]
+campaign_politics_strings_string_send_gift_desc	1544b9ca	忠誠心のある党派に贈り物を送り、関係をさらに深めます。
+campaign_politics_strings_string_send_gift_target_desc	339a6651	この人物に贈り物を送ります。
+campaign_politics_strings_string_send_off_for_tutoring_desc	6976728a	人物を遠方へ遊学に出します。
+campaign_politics_strings_string_send_off_for_tutoring_effect	0f4b2a70	帰還時（成人時）にランダムな能力値 %+n
+campaign_politics_strings_string_send_off_for_tutoring_target_desc	2a45583b	この人物を遠方へ遊学に出します。
+campaign_politics_strings_string_spouse_gravitas	9876a910	配偶者の威厳 %n
+campaign_politics_strings_string_spread_rumours_desc	58187526	人物についての噂を広めます。
+campaign_politics_strings_string_spread_rumours_effect_desc	198e79c5	他党派の一員の権威 %+n
+campaign_politics_strings_string_spread_rumours_target_desc	5456f83c	この人物についての噂を広めます。
+campaign_politics_strings_string_suicide_desc	9ca0b0ee	「神々よ、御手に我が魂を委ねん……」
+campaign_politics_strings_string_usurp_legacy_desc	cea3a00f	正当に己のものであるはずのものを奪い返します。

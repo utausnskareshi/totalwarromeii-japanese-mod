@@ -1,0 +1,47 @@
+event_log_descriptions_event_content_assassination_successful	83e6472d	%N (%S)     -     勢力：%S
+event_log_descriptions_event_content_battle_fought	88db2a9d	対戦相手：%S     -     結果：%S
+event_log_descriptions_event_content_campaign_lost	b56e7c5c	すべては失われた！
+event_log_descriptions_event_content_campaign_won	73bfb1d6	勝利はあなたのものだ！
+event_log_descriptions_event_content_char_defects_theirs	de64558b	%N (%S)     -     離反元：%S
+event_log_descriptions_event_content_char_defects_yours	0573b590	%N (%S)     -     離反先：%S
+event_log_descriptions_event_content_char_develops_skill	0d546335	%N (%S)     -     スキル：%S
+event_log_descriptions_event_content_char_recruited	b1e58efa	%N (%S)     -     所在地：%S
+event_log_descriptions_event_content_char_succession	93ceb8a0	%N     -     継承先：%N
+event_log_descriptions_event_content_diplo_agreement_broken	806c91f7	%S     -     破棄された協定：%S
+event_log_descriptions_event_content_diplo_agreement_negotiated	179bfc80	%S     -     締結された協定：%S
+event_log_descriptions_event_content_diplo_gift_given	b6960a93	贈り主：%S
+event_log_descriptions_event_content_faction_emerges	4270b688	%S     -     首都：%S
+event_log_descriptions_event_content_faction_region_taken	76ca8d0f	%S     -     征服者：%S
+event_log_descriptions_event_title_assassination_successful	a1464bf6	敵を暗殺
+event_log_descriptions_event_title_battle_fought	b46c7f5e	戦闘発生！
+event_log_descriptions_event_title_campaign_lost	424d0923	キャンペーン敗北！
+event_log_descriptions_event_title_campaign_won	fac34fb0	キャンペーン勝利！
+event_log_descriptions_event_title_char_defects_theirs	b8952dcc	陣営に加入
+event_log_descriptions_event_title_char_defects_yours	3932f5a0	陣営を裏切り
+event_log_descriptions_event_title_char_develops_skill	1b9206c6	人物がスキルを習得
+event_log_descriptions_event_title_char_dies_assassin	c69713a9	暗殺された！
+event_log_descriptions_event_title_char_dies_battle	928a8939	戦場に倒れた！
+event_log_descriptions_event_title_char_dies_diplomacy	b6427e28	外交使節が処刑された！
+event_log_descriptions_event_title_char_dies_executed	ee26dd79	処刑！
+event_log_descriptions_event_title_char_dies_natural	88e8e6c3	自然死
+event_log_descriptions_event_title_char_dies_suicide	388c4c75	自害！
+event_log_descriptions_event_title_char_recruited	bd42176f	人物が仕官
+event_log_descriptions_event_title_char_succession	dba987c1	権力の継承
+event_log_descriptions_event_title_diplo_agreement_broken	896f0d59	外交協定の破棄
+event_log_descriptions_event_title_diplo_agreement_negotiated	a6ad763a	外交協定の締結
+event_log_descriptions_event_title_diplo_client_state_established	246bf260	属国の成立
+event_log_descriptions_event_title_diplo_client_state_secedes	d4756763	属国が独立を宣言
+event_log_descriptions_event_title_diplo_faction_encountered	696e935e	勢力と遭遇
+event_log_descriptions_event_title_diplo_gift_given	69d6b5ae	外交上の贈り物
+event_log_descriptions_event_title_diplo_peace	73f17ead	和平成立
+event_log_descriptions_event_title_diplo_vassal_state_established	d463d89c	属国またはサトラップ領を設立
+event_log_descriptions_event_title_diplo_vassal_state_secedes	4bccb1e0	属国またはサトラップ領が独立を宣言
+event_log_descriptions_event_title_diplo_war	158e60ac	宣戦布告！
+event_log_descriptions_event_title_faction_destroyed	98cc3742	勢力の滅亡！
+event_log_descriptions_event_title_faction_development	c68aaf8c	研究完了
+event_log_descriptions_event_title_faction_emerges	36873ab8	勢力の出現
+event_log_descriptions_event_title_faction_region_taken	6132ec63	居住地占領
+event_log_descriptions_event_title_rebel_crushed	3213d904	反乱鎮圧！
+event_log_descriptions_event_title_rebel_crushed_slave	563598b3	奴隷の反乱を鎮圧！
+event_log_descriptions_event_title_rebel_outbreak	2f24ff45	反乱！
+event_log_descriptions_event_title_rebel_outbreak_slave	d4f0ca2d	奴隷の反乱！

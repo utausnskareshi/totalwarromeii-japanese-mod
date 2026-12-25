@@ -1,0 +1,14 @@
+projectile_shot_type_enum_button_tooltip_text_artillery_default	c07f7b7d	標準砲弾||この部隊の標準的な弾種です。
+projectile_shot_type_enum_button_tooltip_text_artillery_explosive	7241cf90	爆裂砲弾||標準砲弾より大きな損害を与えますが、命中精度は下がります。歩兵に最も効果的です。\n\n[[col:green]]対歩兵ボーナス[[/col]]\n\n[[col:red]]命中精度[[/col]]
+projectile_shot_type_enum_button_tooltip_text_artillery_flammable	e48249a2	可燃砲弾||より大きな損害を与えますが、命中精度は下がり、速度も遅くなります。建物を炎上させることがあります。\n\n[[col:green]]損害、対建物ボーナス[[/col]]\n\n[[col:red]]命中精度、装填時間、雨天では使用不可[[/col]]
+projectile_shot_type_enum_button_tooltip_text_artillery_poison	cd179632	毒砲弾||敵の白兵攻撃と防御を下げ、疲労を引き起こします。射程も短くなります。\n\n[[col:red]]白兵攻撃、白兵防御\n射程[[/col]]
+projectile_shot_type_enum_button_tooltip_text_artillery_whistling	52dd5498	唸り砲弾||与える損害は小さくなりますが、恐ろしい音を発します。目標と、弾が頭上を通過した部隊の士気、白兵攻撃、発射速度を低下させます。\n\n[[col:red]]白兵攻撃、毎分発射数\n損害[[/col]]
+projectile_shot_type_enum_button_tooltip_text_explosives	b4b825a6	爆裂壺
+projectile_shot_type_enum_button_tooltip_text_oil	b508a1f4	燃える油
+projectile_shot_type_enum_button_tooltip_text_small_arm_default	196f56a1	標準弾||この部隊の標準的な弾種です。
+projectile_shot_type_enum_button_tooltip_text_small_arm_extended	a0e3786b	長射程弾||射程は伸びますが、与える損害は小さくなります。\n\n[[col:green]]射程[[/col]]\n\n[[col:red]]損害[[/col]]
+projectile_shot_type_enum_button_tooltip_text_small_arm_flaming	413102ff	火炎弾||敵の士気への影響が大きくなりますが、命中精度は下がり、与える損害も小さくなります。建物を炎上させることがあります。\n\n[[col:green]]敵の士気低下、対建物ボーナス[[/col]]\n\n[[col:red]]損害、装填時間、雨天では使用不可[[/col]]
+projectile_shot_type_enum_button_tooltip_text_small_arm_heavy	79bb8e23	重弾||より大きな損害を与えますが、射程が短くなり、命中精度も下がります。\n\n[[col:green]]損害[[/col]]\n\n[[col:red]]射程、命中精度[[/col]]
+projectile_shot_type_enum_button_tooltip_text_small_arm_poison	00b30006	毒弾||敵の白兵攻撃と防御を下げ、目標の部隊を疲労させます。与える損害は小さくなります。\n\n[[col:red]]白兵攻撃・防御\n損害[[/col]]
+projectile_shot_type_enum_button_tooltip_text_small_arm_whistling	d71a24ae	唸り弾||与える損害は小さくなりますが、恐ろしい音を発します。目標と、弾が頭上を通過した部隊の士気、白兵攻撃、発射速度を低下させます。\n\n[[col:red]]白兵攻撃、毎分発射数\n損害[[/col]]
+projectile_shot_type_enum_button_tooltip_text_torch	7d6076ff	松明

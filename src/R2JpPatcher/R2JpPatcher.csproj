@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Total War: ROME II 日本語化パッチ(配布するパッチツール本体)。
+    .NET Framework 4.8 だけで動く単体の exe にするため、NuGet パッケージには依存しない。
+  -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <!-- ソースは BOM なしの UTF-8。コンパイラの文字コード判定に任せず明示する -->
+    <CodePage>65001</CodePage>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AssemblyName>R2JpPatcher</AssemblyName>
+    <RootNamespace>R2JpPatcher</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <Deterministic>true</Deterministic>
+    <!-- Git のコミット番号を exe に埋め込まない。同じソースなら、どのコミットでビルドしても同じ exe になるようにする -->
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>ja</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Product>Total War: ROME II 日本語化パッチ</Product>
+    <AssemblyTitle>Total War: ROME II 日本語化パッチ</AssemblyTitle>
+    <Description>Epic Games 版 Total War: ROME II - Emperor Edition を日本語化する非公式パッチツール</Description>
+    <Company>歌うＬＩＮＥ彼氏</Company>
+    <Copyright>Copyright (c) 2026 歌うＬＩＮＥ彼氏</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+  </ItemGroup>
+
+</Project>

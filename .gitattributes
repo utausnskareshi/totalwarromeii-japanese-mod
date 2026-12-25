@@ -1,0 +1,14 @@
+# 改行コードの扱いを固定する(訳文のハッシュや差分が環境で変わらないようにする)
+* text=auto
+*.cs      text eol=crlf
+*.csproj  text eol=crlf
+*.sln     text eol=crlf
+*.config  text eol=crlf
+*.manifest text eol=crlf
+*.py      text eol=lf
+*.tsv     text eol=lf
+*.md      text eol=lf
+*.ttf     binary
+*.bin     binary
+*.gz      binary
+*.png     binary
